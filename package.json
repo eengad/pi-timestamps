@@ -1,0 +1,18 @@
+{
+  "name": "pi-timestamps",
+  "version": "0.1.0",
+  "description": "Timestamps extension for pi coding agent — message timing widget, elapsed timer, and interactive timeline browser",
+  "keywords": ["pi-package", "pi-extension", "timestamps", "pi-coding-agent"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eengad/pi-timestamps.git"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
